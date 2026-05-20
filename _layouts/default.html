@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'tr' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#131211">
+  <title>{{ page.title }} · Lokal</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="{{ page.title }} · Lokal">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% seo %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-spark">✦</span>
+        <span class="brand-name">Lokal</span>
+        <span class="brand-sub">Hukuki Belgeler</span>
+      </a>
+      <nav class="site-nav">
+        <a href="{{ '/privacy/' | relative_url }}" {% if page.url == '/privacy/' %}class="active"{% endif %}>Gizlilik</a>
+        <a href="{{ '/terms/' | relative_url }}" {% if page.url == '/terms/' %}class="active"{% endif %}>Şartlar</a>
+        <a href="{{ '/subscription/' | relative_url }}" {% if page.url == '/subscription/' %}class="active"{% endif %}>Abonelik</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="content">
+      {% if page.title and page.url != '/' %}
+        <header class="page-header">
+          <h1>{{ page.title }}</h1>
+          {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+          {% if page.effective_date %}<p class="meta">Yürürlük tarihi: {{ page.effective_date }}</p>{% endif %}
+        </header>
+      {% endif %}
+      {{ content }}
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        © 2026 <strong>Limenet</strong> · İletişim:
+        <a href="mailto:hello@limenw.com">hello@limenw.com</a>
+      </p>
+      <p class="muted">
+        <a href="https://github.com/Fortuna50/lokal-legal">Kaynak repo</a>
+        ·
+        <a href="https://apps.apple.com/app/lokal/id0">App Store</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

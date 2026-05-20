@@ -1,0 +1,380 @@
+:root {
+  --bg-primary: #131211;
+  --bg-elevated: #1B1A18;
+  --text-primary: #F5F2EC;
+  --text-muted: rgba(245, 242, 236, 0.62);
+  --text-faint: rgba(245, 242, 236, 0.38);
+  --accent: #C2613F;
+  --border: rgba(255, 255, 255, 0.07);
+  --max-width: 760px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+  background: var(--bg-primary);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand-spark {
+  color: var(--accent);
+  font-size: 18px;
+}
+
+.brand-name {
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: -0.3px;
+}
+
+.brand-sub {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.site-nav {
+  display: flex;
+  gap: 4px;
+}
+
+.site-nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.site-nav a:hover {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
+
+.site-nav a.active {
+  background: rgba(194, 97, 63, 0.15);
+  color: var(--accent);
+}
+
+/* Content */
+main {
+  padding: 48px 0 80px;
+}
+
+.page-header {
+  margin-bottom: 36px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  margin: 0 0 12px;
+}
+
+.page-header .lede {
+  color: var(--text-muted);
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.page-header .meta {
+  color: var(--text-faint);
+  font-size: 13px;
+  margin: 0;
+}
+
+.content {
+  font-size: 16px;
+}
+
+.content h1 {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  margin: 48px 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.content h1:first-child {
+  margin-top: 0;
+}
+
+.content h2 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  margin: 36px 0 12px;
+  color: var(--text-primary);
+}
+
+.content h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 24px 0 8px;
+  color: var(--text-primary);
+}
+
+.content h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 20px 0 6px;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+}
+
+.content p {
+  margin: 0 0 16px;
+  color: var(--text-primary);
+}
+
+.content a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(194, 97, 63, 0.4);
+  transition: border-color 0.15s ease;
+}
+
+.content a:hover {
+  border-bottom-color: var(--accent);
+}
+
+.content strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.content em {
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.content ul,
+.content ol {
+  padding-left: 22px;
+  margin: 0 0 20px;
+}
+
+.content li {
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.content li::marker {
+  color: var(--accent);
+}
+
+.content blockquote {
+  margin: 24px 0;
+  padding: 16px 20px;
+  background: var(--bg-elevated);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  color: var(--text-muted);
+}
+
+.content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.content code {
+  background: var(--bg-elevated);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.content pre {
+  background: var(--bg-elevated);
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+.content pre code {
+  background: transparent;
+  padding: 0;
+  color: var(--text-primary);
+}
+
+.content hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 48px 0;
+}
+
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 14px;
+}
+
+.content th,
+.content td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.content th {
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 12px;
+}
+
+.content td {
+  color: var(--text-primary);
+}
+
+/* Hero cards on index */
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 32px 0;
+}
+
+.doc-card {
+  display: block;
+  padding: 20px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.doc-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.doc-card h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+  color: var(--text-primary);
+}
+
+.doc-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 0 48px;
+  margin-top: 64px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.site-footer p {
+  margin: 0 0 6px;
+}
+
+.site-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.site-footer .muted a {
+  color: var(--text-muted);
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .page-header h1 {
+    font-size: 28px;
+  }
+  .content h1 {
+    font-size: 24px;
+  }
+  .content h2 {
+    font-size: 19px;
+  }
+  .site-nav {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .site-nav a {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+  main {
+    padding: 32px 0 60px;
+  }
+}
+
+/* Light mode override (rare for legal pages, but respect system) */
+@media (prefers-color-scheme: light) {
+  /* Keep dark theme — Lokal branding consistency */
+}
+
+/* Selection color */
+::selection {
+  background: rgba(194, 97, 63, 0.4);
+  color: var(--text-primary);
+}

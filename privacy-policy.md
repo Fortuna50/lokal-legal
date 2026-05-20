@@ -1,7 +1,12 @@
-# Lokal — Gizlilik Politikası / Privacy Policy
+---
+layout: default
+title: "Gizlilik Politikası"
+description: "Lokal uygulamasının gizlilik politikası — Limenet"
+permalink: /privacy/
+effective_date: "20 Mayıs 2026"
+---
 
-**Yürürlük tarihi / Effective date:** 20 Mayıs 2026  
-**Son güncelleme / Last updated:** 20 Mayıs 2026
+**Son güncelleme:** 20 Mayıs 2026
 
 > ⚠️ Bu metin Lokal uygulaması için hazırlanmış bir taslaktır. Yayınlamadan önce bir hukuk danışmanı tarafından gözden geçirilmesi şiddetle önerilir.
 

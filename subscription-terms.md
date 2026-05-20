@@ -1,6 +1,10 @@
-# Lokal — Abonelik Şartları / Subscription Terms
-
-**Yürürlük tarihi / Effective date:** 20 Mayıs 2026
+---
+layout: default
+title: "Abonelik Şartları"
+description: "Lokal Pro abonelik koşulları — Limenet"
+permalink: /subscription/
+effective_date: "20 Mayıs 2026"
+---
 
 > Bu belge, Apple App Store Review yönergelerinin gerektirdiği abonelik şartlarını özetler ve uygulama içi disclosure metinleri ile uyumludur.
 

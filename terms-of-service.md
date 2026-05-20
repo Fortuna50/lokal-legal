@@ -1,7 +1,12 @@
-# Lokal — Kullanım Şartları / Terms of Service
+---
+layout: default
+title: "Kullanım Şartları"
+description: "Lokal uygulamasının kullanım şartları — Limenet"
+permalink: /terms/
+effective_date: "20 Mayıs 2026"
+---
 
-**Yürürlük tarihi / Effective date:** 20 Mayıs 2026  
-**Son güncelleme / Last updated:** 20 Mayıs 2026
+**Son güncelleme:** 20 Mayıs 2026
 
 > ⚠️ Bu metin Lokal uygulaması için hazırlanmış bir taslaktır. Yayınlamadan önce bir hukuk danışmanı tarafından gözden geçirilmesi şiddetle önerilir.
 

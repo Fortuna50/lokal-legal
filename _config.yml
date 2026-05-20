@@ -1,0 +1,42 @@
+title: "Lokal — Hukuki Belgeler"
+description: "Limenet tarafından geliştirilen Lokal uygulamasının gizlilik politikası, kullanım şartları ve abonelik koşulları."
+url: "https://fortuna50.github.io"
+baseurl: "/lokal-legal"
+lang: tr
+
+# Disable default theme — use our custom layout only
+theme: null
+
+# Markdown engine
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+# Permalink style
+permalink: /:title/
+
+# Files to include/exclude
+exclude:
+  - README.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+
+# Plugins (GitHub Pages-supported)
+plugins:
+  - jekyll-seo-tag
+
+# SEO defaults
+author: Limenet
+twitter:
+  username: limenet
+  card: summary
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      author: Limenet
